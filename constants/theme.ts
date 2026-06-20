@@ -27,6 +27,15 @@ export const Colors = {
   },
 };
 
+export const TravelColors = {
+  background: '#F5EDE0',
+  primary: '#F07B2A',
+  textDark: '#1A1A1A',
+  textMuted: '#8A8A8A',
+  cardBg: '#FFFFFF',
+  surface: '#FFF8F0',
+};
+
 export const Fonts = Platform.select({
   ios: {
     /** iOS `UIFontDescriptorSystemDesignDefault` */
