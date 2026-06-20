@@ -30,7 +30,7 @@ export default function WelcomeScreen() {
         <Animated.View entering={FadeInDown.delay(550).springify()} style={styles.buttonSection}>
           <PrimaryButton
             label="Get Started →"
-            onPress={() => router.replace('/(tabs)')}
+            onPress={() => router.push('/onboarding-ai')}
             style={styles.button}
           />
         </Animated.View>

@@ -26,3 +26,11 @@ This is the entry point of the app. Instead of a static image, it immediately en
   - _Staggered Fan Formation:_ Cards have precise background scaling (0.95, 0.9) and alternating rotations (-2°, 4°, 9°) for a 3D fan effect.
   - _Auto-Play & Manual Swiping:_ Top card auto-swipes every 2.5s looping infinitely. User can manually grab and swipe left/right with a spring-based release.
   - _Entrance Stagger:_ Logo and welcome text cascade into view using a smooth, bouncy spring animation (FadeInDown).
+
+
+### Screen 2: The "AI Magic" Teaser
+Shows off the star feature: instant AI itineraries.
+*   **UI Elements:**
+    *   **Headline:** "AI-Powered Itineraries in Seconds."
+    *   **Center Graphic:** A simulated chat bubble or search bar typing out: "A 3-day relaxing trip to Bali...". Below it, skeleton UI cards instantly populate into colorful itinerary cards.
+*   **Animations:** Typewriter effect for the text. Shimmer effect on skeleton cards, followed by a snappy "pop" animation as real cards appear in a cascading sequence.
